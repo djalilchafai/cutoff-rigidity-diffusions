@@ -9,6 +9,9 @@ corrections of the erratum to the published article. Its TeX source is archived 
 **Registered on Palomar (21 November 2026): [PALOMAR-2026-11-21-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-21-000009&version=1)**, commit f3bf366, the 9 theorems and corollaries
 of the paper (`PalomarChallenge.lean`).
 
+**Being imported into [Lean Pool](https://github.com/LeanPool/lean-pool)** (since 21 November 2026), piece by piece; see
+[Lean Pool status](#lean-pool-status) below.
+
 **Palomar surface (20 November 2026).** [`PalomarChallenge.lean`](PalomarChallenge.lean) (274 lines, 9 theorems, 37 definitions; Comparator
 config [`comparator-palomar.json`](comparator-palomar.json)) is the surface proposed for registration: the theorems and corollaries of the
 paper, Theorems 1.1, 1.5, 1.7, 1.9, 3.1, 3.6 and Corollaries 1.3, 1.4, 1.6, and nothing else. It is
@@ -305,6 +308,24 @@ Human semantic review (20 November 2026): D. Chafaï, co-author, checked the 9 s
   [development](verification/development-replay.json), [core](verification/core-replay.json),
   [operator](verification/operator-replay.json), [spectral](verification/spectral-replay.json),
   [curvature](verification/curvature-replay.json), [rigidity](verification/rigidity-replay.json).
+
+## Lean Pool status
+
+Status on 12 December 2026.
+
+- **Proposal:** [lean-pool#924](https://github.com/LeanPool/lean-pool/issues/924) (21 November 2026). On 12 December 2026 it was closed as a
+  duplicate when Lean Pool moved proposals into a single thread, and the import history stays there. Follow-up now happens in
+  [Candidate Projects #1209](https://github.com/LeanPool/lean-pool/issues/1209#issuecomment-7645290710).
+- **Imported so far:** Lean Pool's automated import worker has opened 19 pull requests, all merged:
+  [#946](https://github.com/LeanPool/lean-pool/pull/946) (21 November 2026) to
+  [#1294](https://github.com/LeanPool/lean-pool/pull/1294) (11 December 2026). They cover:
+  - Theorems 1.5 and 3.1 (convex interactions, Euclidean Gaussian factorization);
+  - Theorem 3.6 (Riemannian Gaussian splitting at curvature equality);
+  - the quadratic transport lower bound;
+  - the analytic foundations: closed Dirichlet form, Friedrichs resolvent and semigroup, positivity, conservativity,
+    transition kernels and the Dynkin identity, elliptic regularity in charts, and positive-time smoothing.
+- **Remaining:** the Wasserstein estimates (Theorems 1.1 and 1.9) and the cutoff results (Corollaries 1.3 and 1.4, Theorem 1.7).
+  They will use the stochastic libraries pinned by Lean Pool, not the copies vendored here.
 
 ## Credits and licensing
 
